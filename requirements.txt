@@ -1,0 +1,6 @@
+torch
+matplotlib
+pandas
+numpy
+seaborn
+torchvision

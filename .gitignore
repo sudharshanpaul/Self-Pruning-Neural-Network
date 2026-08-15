@@ -1,0 +1,61 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.Python
+
+# Jupyter / editor settings
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model / training artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+wandb/
+lightning_logs/
+results/
+logs/
+
+# Data and generated outputs
+data/*.zip
+data/*.tar
+data/*.tar.gz
+*.csv
+*.json
+
+# Local environment / secrets
+.env
+.env.*
+*.local
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Misc
+*.log
+
+## data
+data/
