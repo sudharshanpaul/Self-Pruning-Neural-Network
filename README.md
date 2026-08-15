@@ -64,7 +64,7 @@ Key settings at the top of `train.py`:
 
 ```python
 EPOCHS = 15                       # increase for longer training
-LAMBDAS = [1e-7, 1e-6, 1e-5]      # sparsity trade-off sweep
+LAMBDAS = [1e-7, 1e-6, 1e-5, 1e-4, 1e-3]      # sparsity trade-off sweep
 SPARSITY_THRESHOLD = 1e-2         # gate value below which a weight is considered "pruned"
 ```
 
