@@ -124,3 +124,17 @@ The "sparsity level" above is a **soft** metric: it counts gates below a thresho
 - This is a plain MLP, not a CNN, per the task specification — accuracy is naturally lower than a convolutional model would achieve on CIFAR-10, since the network can't exploit spatial structure in the images.
 - `gate_scores` are initialized to a positive constant (4.0 → sigmoid ≈ 0.98) so all connections start nearly "fully open," letting the network train normally before sparsity pressure gradually prunes unneeded weights.
 - Only `weight` is gated — `bias` remains fully trainable and ungated throughout.
+
+## Self-Pruning CNN (Extension)
+
+This self-pruning idea was also extended to a CNN.
+
+| Lambda | Test Accuracy | Sparsity |
+|---|---|---|
+| 1e-07 | 81.80% | 0.00% |
+| **1e-06** | **82.10%** | 46.31% |
+| 1e-05 | 81.12% | 54.72% |
+| 1e-04 | 80.97% | 65.73% |
+| 1e-03 | 75.97% | 87.86% |
+
+Best test accuracy is at λ = 1e-6, while higher λ gives higher sparsity with lower accuracy.
